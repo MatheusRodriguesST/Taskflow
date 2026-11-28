@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primary">#273469</color>
+    <color name="color_primary_variant">#1B2448</color>
+    <color name="color_accent">#F7B32B</color>
+    <color name="color_secondary">#0FA3B1</color>
+    <color name="app_background">#F4F2EA</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#1D2433</color>
+    <color name="text_secondary">#647086</color>
+    <color name="color_delete">#D1495B</color>
+    <color name="color_details">#3D8B7D</color>
+    <color name="color_move_back">#EC8A3C</color>
+    <color name="color_move_next">#0FA3B1</color>
+    <color name="stroke_soft">#DDE1EA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
